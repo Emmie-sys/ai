@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Universe of Artificial Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827;
+            color: #F9FAFB;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3357FF, #33FF57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center my-12">
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight gradient-text">The Universe of AI</h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">An undergraduate's roadmap to the core concepts, applications, and ethical considerations of Artificial Intelligence.</p>
+        </header>
+        
+        <main>
+            <section id="what-is-ai" class="my-16">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl text-cyan-400">Acting Humanly</h3>
+                        <p class="mt-2 text-gray-400">The Turing Test approach. Can a machine exhibit behavior indistinguishable from a human?</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl text-green-400">Thinking Humanly</h3>
+                        <p class="mt-2 text-gray-400">The cognitive modeling approach. Can we build a machine that thinks like a person?</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl text-pink-400">Thinking Rationally</h3>
+                        <p class="mt-2 text-gray-400">The "laws of thought" approach. Can a machine use formal logic to make correct inferences?</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl text-purple-400">Acting Rationally</h3>
+                        <p class="mt-2 text-gray-400">The rational agent approach. Can a machine act optimally to achieve its goals? The modern standard.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="pillars" class="my-16">
+                <h2 class="text-3xl font-bold text-center mb-12">The Pillars of Modern AI</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl mb-4">Pillar 1: Machine Learning</h3>
+                        <p class="text-gray-400 mb-6">Machine Learning is the engine of modern AI, enabling systems to learn from data. Supervised learning, where models are trained on labeled data, is the most common approach, used in everything from spam filters to medical diagnosis.</p>
+                        <div class="chart-container">
+                            <canvas id="mlTypesChart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl mb-4">Pillar 2: Deep Learning</h3>
+                        <p class="text-gray-400 mb-6">A subfield of ML using multi-layered neural networks. The scale of these models, measured in parameters, has grown exponentially, enabling breakthroughs in complex tasks like image and speech recognition.</p>
+                        <div class="chart-container">
+                            <canvas id="deepLearningModelsChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                         <h3 class="font-bold text-xl mb-4">Pillar 3: Natural Language Processing</h3>
+                        <p class="text-gray-400 mb-6">NLP gives machines the ability to understand and generate human language. Key tasks include translation, sentiment analysis, and powering conversational agents, with transformers being the state-of-the-art architecture.</p>
+                        <div class="chart-container">
+                            <canvas id="nlpTasksChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <h3 class="font-bold text-xl mb-4">Pillar 4: Search & Reasoning</h3>
+                        <p class="text-gray-400 mb-6">Classic AI techniques for problem-solving. Informed search algorithms like A* use heuristics to find optimal paths far more efficiently than uninformed methods, critical for logistics, robotics, and game AI.</p>
+                         <div class="chart-container">
+                            <canvas id="searchAlgoChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="applications" class="my-16">
+                <h2 class="text-3xl font-bold text-center mb-12">AI in Action: Industry Adoption</h2>
+                <p class="text-center text-gray-400 max-w-3xl mx-auto mb-8">AI is not a future technology; it's transforming industries today. From optimizing supply chains in retail to discovering new drugs in healthcare, its economic impact is vast and growing. Investment is diversifying from tech into all major sectors.</p>
+                <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700 md:col-span-2">
+                    <div class="chart-container h-96 max-h-[500px]">
+                        <canvas id="industryAdoptionChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ethics" class="my-16">
+                <h2 class="text-3xl font-bold text-center mb-12">The Ethical Compass</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="bg-gray-800 p-6 rounded-lg shadow-lg border border-gray-700">
+                        <div class="chart-container">
+                            <canvas id="ethicsChart"></canvas>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-gray-400 mb-4">As AI's influence grows, so does our responsibility to develop it ethically. Ensuring fairness to avoid bias, maintaining transparency in decision-making, and establishing accountability are critical challenges that require technical solutions and robust governance.</p>
+                        <ul class="list-none space-y-3">
+                            <li class="flex items-start"><span class="text-red-400 mr-3 text-2xl">»</span><div><strong class="text-red-400">Bias:</strong> Models can perpetuate societal biases present in training data.</div></li>
+                            <li class="flex items-start"><span class="text-orange-400 mr-3 text-2xl">»</span><div><strong class="text-orange-400">Transparency:</strong> "Black box" models make it hard to understand their reasoning.</div></li>
+                            <li class="flex items-start"><span class="text-yellow-400 mr-3 text-2xl">»</span><div><strong class="text-yellow-400">Accountability:</strong> Who is responsible when an AI system fails?</div></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-16 py-8 border-t border-gray-700">
+            <p class="text-gray-500">Infographic created for educational purposes. Data is illustrative.</p>
+        </footer>
+    </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    const wrapLabel = (str, maxLen) => {
+        if (str.length <= maxLen) {
+            return str;
+        }
+        const words = str.split(' ');
+        const lines = [];
+        let currentLine = '';
+        for (const word of words) {
+            if ((currentLine + ' ' + word).trim().length > maxLen && currentLine.length > 0) {
+                lines.push(currentLine);
+                currentLine = word;
+            } else {
+                currentLine = (currentLine + ' ' + word).trim();
+            }
+        }
+        if (currentLine.length > 0) {
+            lines.push(currentLine);
+        }
+        return lines;
+    };
+
+    const sharedTooltipConfig = {
+        callbacks: {
+            title: function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                  return label.join(' ');
+                } else {
+                  return label;
+                }
+            }
+        }
+    };
+    
+    const colors = {
+        primary: '#3357FF',
+        secondary: '#33FF57',
+        tertiary: '#FF33A1',
+        quaternary: '#A133FF',
+        accent: '#FF5733',
+        gray: '#4B5563'
+    };
+
+    const mlTypesCtx = document.getElementById('mlTypesChart');
+    if(mlTypesCtx) {
+        new Chart(mlTypesCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Supervised Learning', 'Unsupervised Learning', 'Reinforcement Learning'],
+                datasets: [{
+                    label: 'Project Distribution',
+                    data: [65, 25, 10],
+                    backgroundColor: [colors.primary, colors.secondary, colors.tertiary],
+                    borderColor: '#1f2937',
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#D1D5DB' }
+                    },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    }
+
+    const dlModelsCtx = document.getElementById('deepLearningModelsChart');
+    if(dlModelsCtx) {
+        new Chart(dlModelsCtx, {
+            type: 'bar',
+            data: {
+                labels: ['AlexNet (2012)', 'VGG-16 (2014)', 'ResNet-50 (2015)', 'GPT-3 (2020)'],
+                datasets: [{
+                    label: 'Model Parameters (Log Scale)',
+                    data: [60000000, 138000000, 25000000, 175000000000],
+                    backgroundColor: [colors.primary, colors.secondary, colors.tertiary, colors.accent],
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        type: 'logarithmic',
+                        ticks: { color: '#9CA3AF' },
+                        grid: { color: '#374151' }
+                    },
+                    y: {
+                        ticks: { color: '#D1D5DB' },
+                        grid: { color: '#374151' }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    }
+
+    const nlpTasksCtx = document.getElementById('nlpTasksChart');
+    if(nlpTasksCtx) {
+        new Chart(nlpTasksCtx, {
+            type: 'bubble',
+            data: {
+                datasets: [
+                    { label: 'Machine Translation', data: [{x: 20, y: 30, r: 25}], backgroundColor: colors.primary },
+                    { label: 'Sentiment Analysis', data: [{x: 40, y: 50, r: 22}], backgroundColor: colors.secondary },
+                    { label: 'Summarization', data: [{x: 60, y: 25, r: 18}], backgroundColor: colors.tertiary },
+                    { label: 'Named Entity Recognition', data: [{x: 75, y: 60, r: 15}], backgroundColor: colors.quaternary },
+                    { label: 'Question Answering', data: [{x: 30, y: 70, r: 20}], backgroundColor: colors.accent }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { ticks: { color: '#9CA3AF' }, grid: { color: '#374151' }},
+                    y: { ticks: { color: '#9CA3AF' }, grid: { color: '#374151' }}
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#D1D5DB' }
+                    },
+                    tooltip: {
+                        callbacks: {
+                             label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                label += `(Impact: ${context.raw.r})`;
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    }
+    
+    const searchAlgoCtx = document.getElementById('searchAlgoChart');
+    if(searchAlgoCtx) {
+        const rawLabels = ['Breadth-First Search', 'Depth-First Search', 'Greedy Best-First', 'A* Search'];
+        const processedLabels = rawLabels.map(label => wrapLabel(label, 16));
+        new Chart(searchAlgoCtx, {
+            type: 'bar',
+            data: {
+                labels: processedLabels,
+                datasets: [{
+                    label: 'Nodes Expanded to Find Solution',
+                    data: [5000, 8000, 1500, 500],
+                    backgroundColor: [colors.gray, colors.gray, colors.accent, colors.secondary]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { color: '#9CA3AF' },
+                        grid: { color: '#374151' }
+                    },
+                    x: {
+                        ticks: { color: '#D1D5DB' },
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    }
+
+    const industryAdoptionCtx = document.getElementById('industryAdoptionChart');
+    if(industryAdoptionCtx) {
+        new Chart(industryAdoptionCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Healthcare', 'Finance', 'Retail', 'Automotive', 'Manufacturing'],
+                datasets: [
+                    {
+                        label: 'R&D Investment',
+                        data: [40, 30, 25, 35, 20],
+                        backgroundColor: colors.primary,
+                    },
+                    {
+                        label: 'Process Automation',
+                        data: [20, 45, 35, 25, 40],
+                        backgroundColor: colors.secondary,
+                    },
+                    {
+                        label: 'Customer Facing Products',
+                        data: [15, 20, 40, 30, 10],
+                        backgroundColor: colors.tertiary,
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { stacked: true, ticks: { color: '#D1D5DB' }, grid: { display: false } },
+                    y: { stacked: true, ticks: { color: '#9CA3AF' }, grid: { color: '#374151' } }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { color: '#D1D5DB' }
+                    },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    }
+
+    const ethicsCtx = document.getElementById('ethicsChart');
+    if(ethicsCtx) {
+        new Chart(ethicsCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Fairness', 'Transparency', 'Accountability', 'Privacy', 'Safety', 'Reliability'],
+                datasets: [{
+                    label: 'Area of Ethical Focus',
+                    data: [8, 6, 7, 9, 9, 8],
+                    fill: true,
+                    backgroundColor: 'rgba(51, 87, 255, 0.2)',
+                    borderColor: colors.primary,
+                    pointBackgroundColor: colors.primary,
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: colors.primary
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: '#4B5563' },
+                        grid: { color: '#4B5563' },
+                        pointLabels: { color: '#D1D5DB', font: { size: 14 }},
+                        ticks: {
+                           color: '#111827',
+                           backdropColor: '#4B5563',
+                           stepSize: 2
+                        }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: sharedTooltipConfig
+                }
+            }
+        });
+    }
+});
+</script>
+</body>
+</html>
